@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warda Babywears | Organic Cotton Baby Clothes & Accessories</title>
+  <meta name="description" content="Discover Warda Babywears - Premium 100% organic cotton baby clothes, rompers, knit sets, and accessories designed for gentle comfort.">
+  
+  <!-- Google Fonts & Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#4E6146',
+            'primary-light': '#667A5D',
+            'primary-container': '#E8EFE5',
+            secondary: '#8C4E35',
+            'secondary-light': '#A8654B',
+            surface: '#FFF8F4',
+            'surface-bright': '#FFFFFF',
+            'surface-container-low': '#FBF2EB',
+            'surface-container': '#F5ECE5',
+            'on-surface': '#1F1B17',
+            'on-surface-muted': '#645E56',
+            'outline-variant': '#C4C8BE',
+          },
+          fontFamily: {
+            display: ['Quicksand', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-primary">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-primary text-white text-xs font-semibold py-2 px-4 text-center tracking-wide flex items-center justify-center gap-2">
+    <span>✨ Welcome to <strong>Warda Babywears</strong>! Free Express Shipping on Orders Over $75</span>
+    <span class="hidden sm:inline-block">| 🌿 100% Certified Organic Cotton</span>
+  </div>
+
+  <!-- Glassmorphism Main Header -->
+  <header id="main-header" class="glass-header sticky top-0 w-full z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="brand-logo text-2xl font-bold tracking-tight text-secondary hover:opacity-90 transition-opacity">
+        Warda Babywears
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-on-surface-muted">
+        <a href="#hero" class="hover:text-primary transition-colors">Home</a>
+        <a href="#shop" class="text-primary font-bold border-b-2 border-primary pb-0.5">Shop All</a>
+        <a href="#about" class="hover:text-primary transition-colors">About Warda</a>
+        <a href="#features" class="hover:text-primary transition-colors">Why Organic</a>
+        <a href="#reviews" class="hover:text-primary transition-colors">Reviews</a>
+      </nav>
+
+      <!-- Header Action Icons -->
+      <div class="flex items-center gap-3">
+        <!-- Search Button -->
+        <button 
+          onclick="showToast('Search coming soon!')" 
+          class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-primary transition-colors"
+          title="Search"
+        >
+          <span class="material-symbols-outlined text-xl">search</span>
+        </button>
+
+        <!-- Wishlist Button -->
+        <button 
+          onclick="showToast('Wishlist feature saved!')" 
+          class="hidden sm:flex w-10 h-10 rounded-full hover:bg-surface-container items-center justify-center text-primary transition-colors"
+          title="Wishlist"
+        >
+          <span class="material-symbols-outlined text-xl">favorite</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button 
+          onclick="toggleCartDrawer(true)" 
+          class="relative w-10 h-10 rounded-full bg-primary-container hover:bg-primary hover:text-white text-primary flex items-center justify-center transition-all duration-300 shadow-sm"
+          title="Cart"
+        >
+          <span class="material-symbols-outlined text-xl">shopping_cart</span>
+          <span id="cart-count-badge" class="absolute -top-1 -right-1 bg-secondary text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center shadow-md">
+            2
+          </span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button 
+          onclick="showToast('Mobile menu opened!')" 
+          class="md:hidden w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-primary"
+        >
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative overflow-hidden pt-8 pb-16 lg:pt-16 lg:pb-24">
+    <!-- Ambient Animated Blobs -->
+    <div class="absolute -top-20 -left-20 w-96 h-96 bg-primary-container/40 rounded-full blur-3xl animate-float"></div>
+    <div class="absolute top-1/2 -right-20 w-96 h-96 bg-secondary-container/40 rounded-full blur-3xl animate-float delay-300"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 animate-fade-in-up">
+          <div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full text-xs font-semibold text-secondary mb-6 border border-outline-variant/30 shadow-xs">
+            <span class="material-symbols-outlined text-base">eco</span> 100% Certified Organic Babywear
+          </div>
+          
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-on-surface leading-tight mb-6">
+            Pure Softness for Your <span class="text-secondary italic">Little Ones</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-on-surface-muted max-w-xl mb-8 leading-relaxed">
+            Crafted with love at <strong>Warda Babywears</strong>. Hypoallergenic, breathable, and ultra-gentle fabrics made for sleep, play, and newborn hugs.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a 
+              href="#shop" 
+              class="bg-primary hover:bg-primary-light text-white text-sm font-semibold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 flex items-center gap-2 animate-glow"
+            >
+              <span>Shop New Collection</span>
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </a>
+
+            <a 
+              href="#about" 
+              class="bg-surface-bright hover:bg-surface-container text-on-surface border border-outline-variant/40 text-sm font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:scale-105"
+            >
+              Our Story
+            </a>
+          </div>
+
+          <!-- Quick Trust Metrics -->
+          <div class="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-outline-variant/30">
+            <div>
+              <div class="font-display text-2xl font-bold text-primary">100%</div>
+              <div class="text-xs text-on-surface-muted font-medium">Organic Cotton</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl font-bold text-secondary">50k+</div>
+              <div class="text-xs text-on-surface-muted font-medium">Happy Babies</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl font-bold text-primary">4.9 ★</div>
+              <div class="text-xs text-on-surface-muted font-medium">Parent Rating</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Media Showcase -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Main Hero Image Container -->
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] border-4 border-white bg-surface-container-low">
+              <img 
+                src="WhatsApp Image 2026-07-10 at 3.43.49 PM.jpeg" 
+                alt="Warda Babywears Floral Romper Set" 
+                class="w-full h-full object-cover animate-float"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+              
+              <div class="absolute bottom-6 left-6 right-6 text-white backdrop-blur-md bg-white/20 p-4 rounded-2xl border border-white/30">
+                <div class="text-xs uppercase font-bold tracking-wider opacity-80">Featured Outfit</div>
+                <div class="font-display text-lg font-bold">Warda Organic Floral Romper</div>
+                <div class="text-sm font-semibold text-amber-200 mt-1">$34.00</div>
+              </div>
+            </div>
+
+            <!-- Floating Badge Card 1 -->
+            <div class="absolute -top-6 -left-6 bg-white p-3.5 rounded-2xl shadow-xl flex items-center gap-3 border border-outline-variant/20 animate-float delay-200">
+              <div class="w-10 h-10 rounded-full bg-secondary-container text-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined text-xl">child_care</span>
+              </div>
+              <div>
+                <div class="text-xs font-bold text-on-surface">Ultra Soft</div>
+                <div class="text-[10px] text-on-surface-muted">Newborn Sensitive Skin</div>
+              </div>
+            </div>
+
+            <!-- Floating Badge Card 2 -->
+            <div class="absolute -bottom-6 -right-6 bg-white p-3.5 rounded-2xl shadow-xl flex items-center gap-3 border border-outline-variant/20 animate-float delay-400">
+              <div class="w-10 h-10 rounded-full bg-primary-container text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-xl">verified</span>
+              </div>
+              <div>
+                <div class="text-xs font-bold text-on-surface">GOTS Certified</div>
+                <div class="text-[10px] text-on-surface-muted">Non-Toxic Dyes</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Highlight Section -->
+  <section id="features" class="py-12 bg-surface-container-low border-y border-outline-variant/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        
+        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/60 backdrop-blur-sm border border-outline-variant/20">
+          <div class="w-12 h-12 rounded-2xl bg-primary-container text-primary flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-2xl">eco</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-on-surface">100% Organic</h4>
+            <p class="text-xs text-on-surface-muted">Chemical-free cotton</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/60 backdrop-blur-sm border border-outline-variant/20">
+          <div class="w-12 h-12 rounded-2xl bg-secondary-container text-secondary flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-2xl">local_shipping</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-on-surface">Fast Express</h4>
+            <p class="text-xs text-on-surface-muted">Free shipping over $75</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/60 backdrop-blur-sm border border-outline-variant/20">
+          <div class="w-12 h-12 rounded-2xl bg-primary-container text-primary flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-2xl">sentiment_very_satisfied</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-on-surface">Gentle Snaps</h4>
+            <p class="text-xs text-on-surface-muted">Nickel-free buttoning</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/60 backdrop-blur-sm border border-outline-variant/20">
+          <div class="w-12 h-12 rounded-2xl bg-secondary-container text-secondary flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-2xl">published_with_changes</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-on-surface">Easy Returns</h4>
+            <p class="text-xs text-on-surface-muted">30-day guarantee</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop Collection Section -->
+  <section id="shop" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal-on-scroll">
+      <span class="text-xs font-bold uppercase tracking-widest text-secondary mb-2 block">Our Collections</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-on-surface mb-4">
+        Explore Warda Babywears Favorites
+      </h2>
+      <p class="text-sm sm:text-base text-on-surface-muted">
+        Thoughtfully designed clothes made with delicate seams, easy snaps, and timeless natural shades.
+      </p>
+    </div>
+
+    <!-- Category Filter Bar -->
+    <div class="flex flex-wrap justify-center items-center gap-3 mb-12 reveal-on-scroll">
+      <button onclick="filterProducts('all', this)" class="category-pill active">All Outfits</button>
+      <button onclick="filterProducts('rompers', this)" class="category-pill">Rompers & Onesies</button>
+      <button onclick="filterProducts('sets', this)" class="category-pill">Matching Sets</button>
+      <button onclick="filterProducts('sweaters', this)" class="category-pill">Knit Sweaters</button>
+      <button onclick="filterProducts('accessories', this)" class="category-pill">Beanies & Accessories</button>
+    </div>
+
+    <!-- Product Showcase Grid -->
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Injected dynamically via app.js -->
+    </div>
+  </section>
+
+  <!-- Brand Story / About Section -->
+  <section id="about" class="py-20 bg-surface-container-low relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Collage of Local Warda Images -->
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4 reveal-on-scroll">
+          <div class="space-y-4">
+            <img src="WhatsApp Image 2026-07-10 at 4.00.45 PM.jpeg" alt="Warda Cotton Suit" class="rounded-3xl shadow-md object-cover h-64 w-full hover:scale-105 transition-transform duration-500" />
+            <img src="d.jpeg" alt="Warda Knit Outfit" class="rounded-3xl shadow-md object-cover h-48 w-full hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="space-y-4 pt-8">
+            <img src="k.jpeg" alt="Warda Infant Suit" class="rounded-3xl shadow-md object-cover h-48 w-full hover:scale-105 transition-transform duration-500" />
+            <img src="o.jpeg" alt="Warda Baby Set" class="rounded-3xl shadow-md object-cover h-64 w-full hover:scale-105 transition-transform duration-500" />
+          </div>
+        </div>
+
+        <!-- Story Text Content -->
+        <div class="lg:col-span-6 reveal-on-scroll">
+          <span class="text-xs font-bold uppercase tracking-widest text-primary mb-2 block">Crafted With Care</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-on-surface mb-6">
+            The Warda Babywears Promise
+          </h2>
+          <p class="text-sm sm:text-base text-on-surface-muted mb-4 leading-relaxed">
+            At <strong>Warda Babywears</strong>, we believe every newborn deserves the touch of pure, uncompromised comfort. Our garments are thoughtfully stitched using GOTS-certified organic cotton, ensuring zero harsh chemicals touch sensitive baby skin.
+          </p>
+          <p class="text-sm sm:text-base text-on-surface-muted mb-6 leading-relaxed">
+            From expandable necklines to tagless interior labels, every tiny detail is engineered to make dressing easy for parents and peaceful for babies.
+          </p>
+
+          <div class="space-y-3 mb-8">
+            <div class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+              <span class="w-6 h-6 rounded-full bg-primary-container text-primary flex items-center justify-center text-xs">✓</span>
+              <span>100% Hypoallergenic & Chemical-Free Fabric</span>
+            </div>
+            <div class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+              <span class="w-6 h-6 rounded-full bg-primary-container text-primary flex items-center justify-center text-xs">✓</span>
+              <span>Hand-stitched reinforced seams for durability</span>
+            </div>
+            <div class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+              <span class="w-6 h-6 rounded-full bg-primary-container text-primary flex items-center justify-center text-xs">✓</span>
+              <span>Sustainable & Eco-friendly recyclable packaging</span>
+            </div>
+          </div>
+
+          <button onclick="showToast('Thank you for learning about Warda Babywears!')" class="bg-primary hover:bg-primary-light text-white text-xs font-bold px-8 py-3.5 rounded-full transition-all shadow-md">
+            Learn More About Our Fabric
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials Section -->
+  <section id="reviews" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-xl mx-auto mb-16 reveal-on-scroll">
+      <span class="text-xs font-bold uppercase tracking-widest text-secondary mb-2 block">Loved By Parents</span>
+      <h2 class="font-display text-3xl font-extrabold text-on-surface">What Moms & Dads Say</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <div class="p-8 rounded-3xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-md transition-all reveal-on-scroll">
+        <div class="flex items-center gap-1 text-amber-400 mb-4">
+          ★★★★★
+        </div>
+        <p class="text-sm text-on-surface-muted italic mb-6 leading-relaxed">
+          "The fabric of the Warda Embroidered Cotton Suit is unbelievably soft! It washes so well and stays soft after every laundry cycle."
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-primary-container text-primary font-bold flex items-center justify-center text-xs">
+            SA
+          </div>
+          <div>
+            <div class="font-display font-bold text-sm text-on-surface">Sarah A.</div>
+            <div class="text-xs text-on-surface-muted">Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-8 rounded-3xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-md transition-all reveal-on-scroll delay-100">
+        <div class="flex items-center gap-1 text-amber-400 mb-4">
+          ★★★★★
+        </div>
+        <p class="text-sm text-on-surface-muted italic mb-6 leading-relaxed">
+          "I bought the Luxe Newborn Welcome Set for my sister's baby shower. It arrived beautifully packaged and was the star gift of the party!"
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-secondary-container text-secondary font-bold flex items-center justify-center text-xs">
+            MR
+          </div>
+          <div>
+            <div class="font-display font-bold text-sm text-on-surface">Maria R.</div>
+            <div class="text-xs text-on-surface-muted">Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-8 rounded-3xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-md transition-all reveal-on-scroll delay-200">
+        <div class="flex items-center gap-1 text-amber-400 mb-4">
+          ★★★★★
+        </div>
+        <p class="text-sm text-on-surface-muted italic mb-6 leading-relaxed">
+          "Warda Babywears rompers are a lifesaver. The nickel-free snaps make late night changes super fast!"
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-primary-container text-primary font-bold flex items-center justify-center text-xs">
+            EK
+          </div>
+          <div>
+            <div class="font-display font-bold text-sm text-on-surface">Emily K.</div>
+            <div class="text-xs text-on-surface-muted">Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Newsletter Subscription Banner -->
+  <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="relative rounded-3xl bg-gradient-to-r from-primary to-primary-light p-8 md:p-14 text-white overflow-hidden shadow-xl reveal-on-scroll">
+      <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-white/10 rounded-full blur-2xl"></div>
+      
+      <div class="max-w-2xl relative z-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-200 mb-2 block">Join Warda Family</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold mb-4">Get 10% Off Your First Order</h2>
+        <p class="text-sm text-white/90 mb-8">Subscribe to receive exclusive collection drops, eco-friendly parenting tips, and secret discounts.</p>
+        
+        <form onsubmit="event.preventDefault(); showToast('🎉 Subscribed! Your 10% discount code is WARDA10'); this.reset();" class="flex flex-col sm:flex-row gap-3">
+          <input 
+            type="email" 
+            placeholder="Enter your email address..." 
+            required 
+            class="px-5 py-3.5 rounded-full bg-white/10 backdrop-blur-md text-white placeholder-white/70 border border-white/30 text-sm focus:outline-none focus:bg-white/20 flex-grow"
+          />
+          <button type="submit" class="bg-secondary hover:bg-secondary-light text-white font-bold px-8 py-3.5 rounded-full text-sm transition-all shadow-md">
+            Claim Discount
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-on-surface text-surface py-16 border-t border-outline-variant/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10">
+      
+      <div>
+        <a href="#" class="brand-logo text-2xl font-bold text-white mb-4 block">Warda Babywears</a>
+        <p class="text-xs text-surface/70 leading-relaxed mb-6">
+          Premium organic cotton baby apparel designed with love for gentle skin and unforgettable memories.
+        </p>
+        <div class="flex gap-3 text-surface/80">
+          <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center cursor-pointer hover:bg-primary transition-colors">f</span>
+          <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center cursor-pointer hover:bg-primary transition-colors">ig</span>
+          <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center cursor-pointer hover:bg-primary transition-colors">p</span>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-sm text-white mb-4">Shop Collections</h4>
+        <ul class="space-y-2 text-xs text-surface/70">
+          <li><a href="#shop" class="hover:text-white transition-colors">Organic Rompers</a></li>
+          <li><a href="#shop" class="hover:text-white transition-colors">Knit Sweater Sets</a></li>
+          <li><a href="#shop" class="hover:text-white transition-colors">Infant Bodysuits</a></li>
+          <li><a href="#shop" class="hover:text-white transition-colors">Newborn Welcome Sets</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-sm text-white mb-4">Customer Care</h4>
+        <ul class="space-y-2 text-xs text-surface/70">
+          <li><a href="#" onclick="showToast('Free Shipping on orders over $75')" class="hover:text-white transition-colors">Shipping & Delivery</a></li>
+          <li><a href="#" onclick="showToast('30-Day Money Back Guarantee')" class="hover:text-white transition-colors">Returns Policy</a></li>
+          <li><a href="#" onclick="showToast('All products GOTS Certified Organic')" class="hover:text-white transition-colors">Organic Care Guide</a></li>
+          <li><a href="#" onclick="showToast('Contact us at support@wardababywears.com')" class="hover:text-white transition-colors">Contact Support</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-sm text-white mb-4">Warda Guarantee</h4>
+        <p class="text-xs text-surface/70 leading-relaxed mb-4">
+          Every garment is quality inspected and certified free from toxic chemicals.
+        </p>
+        <div class="inline-flex items-center gap-2 bg-white/10 px-3 py-1.5 rounded-full text-xs font-semibold text-amber-200">
+          <span class="material-symbols-outlined text-sm">verified</span> 100% Money-Back Guarantee
+        </div>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-surface/50">
+      <div>© 2026 Warda Babywears. All rights reserved.</div>
+      <div class="flex gap-6 mt-4 sm:mt-0">
+        <a href="#" class="hover:text-white">Privacy Policy</a>
+        <a href="#" class="hover:text-white">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Shopping Cart Drawer -->
+  <div id="cart-drawer" class="cart-drawer fixed top-0 right-0 w-full sm:w-[420px] h-full bg-surface-bright z-50 shadow-2xl flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-6 border-b border-outline-variant/30 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-primary text-2xl">shopping_bag</span>
+        <h3 class="font-display font-bold text-lg text-on-surface">Your Shopping Cart</h3>
+      </div>
+      <button onclick="toggleCartDrawer(false)" class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-muted">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress Indicator -->
+    <div class="px-6 py-3 bg-surface-container-low border-b border-outline-variant/20">
+      <div id="free-shipping-message" class="text-xs text-on-surface mb-1.5 text-center font-medium">
+        Add <strong>$15.00</strong> more for <strong>FREE Express Shipping</strong>!
+      </div>
+      <div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+        <div id="free-shipping-progress" class="h-full bg-primary transition-all duration-500" style="width: 80%;"></div>
+      </div>
+    </div>
+
+    <!-- Cart Item List -->
+    <div id="cart-items-list" class="flex-grow overflow-y-auto p-6 space-y-4">
+      <!-- Dynamically populated via app.js -->
+    </div>
+
+    <!-- Drawer Footer / Checkout -->
+    <div class="p-6 border-t border-outline-variant/30 bg-surface-container-low/50 space-y-4">
+      <div class="flex justify-between text-sm">
+        <span class="text-on-surface-muted font-medium">Subtotal:</span>
+        <span id="cart-subtotal" class="font-bold text-on-surface">$76.00</span>
+      </div>
+      <div class="flex justify-between text-base font-bold">
+        <span>Total:</span>
+        <span id="cart-total" class="text-primary text-xl">$76.00</span>
+      </div>
+
+      <button 
+        onclick="triggerCheckout()" 
+        class="w-full bg-primary hover:bg-primary-light text-white font-bold py-4 rounded-full shadow-lg transition-all hover:scale-[1.02] flex items-center justify-center gap-2"
+      >
+        <span>Proceed to Checkout</span>
+        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Quick View Modal Container -->
+  <div id="quick-view-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div id="quick-view-content" class="bg-white rounded-3xl max-w-3xl w-full shadow-2xl overflow-hidden relative animate-fade-in-up">
+      <!-- Content populated dynamically -->
+    </div>
+  </div>
+
+  <!-- Shared Backdrop Overlay -->
+  <div id="drawer-overlay" onclick="toggleCartDrawer(false); closeQuickView();" class="overlay fixed inset-0 z-40"></div>
+  <div id="modal-overlay" onclick="closeQuickView();" class="overlay fixed inset-0 z-40"></div>
+
+  <!-- App Script -->
+  <script src="./app.js"></script>
+</body>
+</html>
